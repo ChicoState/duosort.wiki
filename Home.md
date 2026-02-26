@@ -5,7 +5,7 @@
 ## UX Team Members
 
 * **[Kaiya Hatashita](https://chicostate.github.io/ux-klhatashita/)** - !!!List of Person A's primary contributions!!!
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Lindsey Lydon](https://github.com/ChicoState/ux-llydon)** - Drew sketch for DuoSort, Drew the revised fina sketch to share with the 430 team on Slack. 
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
