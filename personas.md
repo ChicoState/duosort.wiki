@@ -34,7 +34,7 @@
 
 > Needs:
 > * larger font size
-> `easy to navigate interface`
+> * easy to navigate interface
 
 > Pain Points:
 > * Tedious manual sorting
