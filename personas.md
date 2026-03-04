@@ -57,7 +57,7 @@
 > Pain Points:
 > * Scrolling down years to find what she wants
 ***
-![](https://github.com/user-attachments/assets/6244108b-437d-4db3-b517-e1042db0f4ea)
+![](https://github.com/user-attachments/assets/5f16a8eb-3625-4a2a-8e8c-5e1045e2e7a5)
 ### Sarah Patel
 > Demographic:
 > * Age: 24
