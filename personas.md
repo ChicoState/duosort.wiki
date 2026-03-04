@@ -39,7 +39,7 @@
 > Pain Points:
 > * Remembering what photos she has already sorted through
 ***
-![](https://github.com/user-attachments/assets/6244108b-437d-4db3-b517-e1042db0f4ea)
+![](https://github.com/user-attachments/assets/8c4e81eb-08a4-46bf-8fe4-479de5b2815e)
 ### Janet Johnson
 > Demographic:
 > * Age: 30
