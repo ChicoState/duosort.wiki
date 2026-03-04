@@ -20,7 +20,7 @@
 > * Tedious manual sorting
 > * Difficulty tracking duplicates across platforms
 ***
-![](https://github.com/user-attachments/assets/ec3c432d-e9f6-4fca-adf6-bd18b8f89b37)
+![](https://github.com/user-attachments/assets/67e529c3-8104-4e1f-82db-011768ceb2ef)
 ### Martha Arnold
 > Demographic:
 > * Age: 65
