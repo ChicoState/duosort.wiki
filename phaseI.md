@@ -2,7 +2,7 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Sorting through past and current photos is a tedious and frustrating process. DuoSort aims to innovate and improve upon this, allowing the user to access and sync multiple photo sources at the same time, enlarge target images, and delete or keep with only one click. 
 
 ## Methods
 
