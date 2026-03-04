@@ -1,6 +1,6 @@
 # Personas
 
-![](https://github.com/user-attachments/assets/6244108b-437d-4db3-b517-e1042db0f4ea)
+![](https://github.com/user-attachments/assets/05800102-8219-41d9-9e42-08748541aecd)
 ### Maya Rodriguez
 > Demographic:
 > * Age: 28
