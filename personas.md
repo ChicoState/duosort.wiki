@@ -100,6 +100,14 @@
 > * Possibly having to pay for more cloud storage space for redundant media
 ***
 # Scenarios
-
-!!!Scenario!!!
-* * * 
+### Preparing for a Client Project
+> Maya is preparing for a client photoshoot and needs extra storage on her laptop to import new RAW images. Her photo library contains years of duplicates and outdated edits across multiple devices. She wants to clean up efficiently while ensuring her archived work remains backed up. Without a reliable way to manage this, she risks wasting valuable time before the shoot.
+### Preparing for a Conference Presentation
+> Sarah is preparing slides for an upcoming research presentation. While working on her laptop, she needs to include photos she recently took on her phone, such as whiteboard notes and diagrams. Because she prefers accessing these images directly on her laptop rather than emailing them to herself, her device has accumulated many photos over time. As she finalizes her presentation, she receives a low-storage warning that slows her work and risks disrupting her preparation. She needs to quickly free up space while feeling confident that her important images are still safely available elsewhere so she can complete her presentation without added stress.
+### Girls Trip Photos
+> Janet took many photos on her girls trip in 2019, and is finally motivated to sort through them. Clicking on each individual photo from 2019 to view it full size and individually delete each one is tedious. She wants a sliding where she can see the photos from that specific range of time, swipe left and right to delete and keep, and then have that automatically load back to both her apple photos and google photos. 
+### Wait, what did I do?
+> Martha is working on clearing the many photos she’s taken over the years, but gets tired and doesn’t like to stare at the screen for long periods. But every time she opens her phone, she doesn’t remember what she’s already sorted through, and what she still has left to work on! She ends up doing the same work twice, and at this rate she’ll never reach her goals. 
+### Homework Stress
+> Davd Kim forgot that he has homework due for his CSCI 411 course this weekend. He has two days to try to complete the project, so he is a bit stressed but he can crack this out in time. However when he tried to pull down the starter skeleton code that his professor provided his system says that he doesn’t have the memory to download the code. His majority of storage is for his media, he has a lot of screenshots. So he needs to be able to sort and erase photos that are backed up to another device to free up the space on his machine to work on the code locally. He can’t pay for more storage because he only has $8 in his bank account until he gets paid in 4 days. He is going to have to take time to manually confirm that the videos and photos he is getting rid of to clear up space are not important or are already backed up somewhere else. This cuts into his critical time for getting his assignment completed on time.
+***
