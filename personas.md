@@ -77,7 +77,7 @@
 > * Time spent manually deciding which photos are safe to delete
 > * Anxiety about accidentally deleting important academic materials
 ***
-![](https://github.com/user-attachments/assets/6244108b-437d-4db3-b517-e1042db0f4ea)
+![](https://github.com/user-attachments/assets/9c88ae80-09a9-4390-8811-03e1feb73757)
 ### David Kim
 > Demographic:
 > * Age: 21
