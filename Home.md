@@ -20,7 +20,30 @@
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+Initial research and design focused on improving how users organize and manage photos across multiple devices and storage platforms. DuoSort aims to simplify the process of sorting, syncing, and safely deleting photos while giving users confidence that important images remain backed up.
+
+- Competitive analysis revealed several limitations in existing photo management tools:
+  - Syncing tools such as PhotoSync provide quick transfers but limited control when deleting photos across devices
+  - Manual photo sorting offers full control but becomes tedious and overwhelming for large photo libraries
+  - Platforms like Mylio and Ente support syncing and security features but lack intuitive workflows for quickly reviewing and sorting photos
+  - Google Takeout allows exporting photos but requires repetitive manual steps for ongoing management
+
+- User analysis revealed several common frustrations with current photo management workflows:
+  - Sorting large photo libraries is time-consuming and repetitive
+  - Users often feel uncertain about where photos are stored across devices and cloud services
+  - Many users fear accidentally deleting important photos or original backups
+  - Users want faster ways to review, keep, or delete photos in bulk
+
+- Personas and scenarios revealed important user experience needs:
+  - Professionals managing large photo archives need efficient organization tools without risking original files
+  - Students and everyday users want quick ways to free up storage space across devices
+  - Less technical users require simple navigation and clear visual feedback while sorting photos
+
+- Sketches and diagrams illustrate early design concepts:
+  - A unified gallery interface that displays photos from multiple devices in one place
+  - Quick sorting interactions allowing users to keep or delete photos with minimal effort
+  - Clear indicators showing where photos are stored or backed up
+  - Simple syncing options for managing photos across multiple devices
 
 [Full phase I report](phaseI/)
 
