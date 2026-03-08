@@ -37,6 +37,6 @@ We then used the insights gathered from these research methods to design DuoSort
 
 ## Caveats
 
-- <u> Our methods did not include any user analysis, only input from the UX team members.
-- <u> The evaluated competitors were chosen and evaluated quickly, any information behind paywalls was not accessed. 
-- <u> This was exploratory, early stage research. Information found may not be fully accurate and conclusions drawn should be validated through additional testing. 
+- Our methods did not include any user analysis, only input from the UX team members.
+- The evaluated competitors were chosen and evaluated quickly, any information behind paywalls was not accessed. 
+- This was exploratory, early stage research. Information found may not be fully accurate and conclusions drawn should be validated through additional testing. 
