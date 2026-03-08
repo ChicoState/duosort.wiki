@@ -37,4 +37,6 @@ We then used the insights gathered from these research methods to design DuoSort
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+- <u> Our methods did not include any user analysis, only input from the UX team members.
+- <u> The evaluated competitors were chosen and evaluated quickly, any information behind paywalls was not accessed. 
+- <u> This was exploratory, early stage research. Information found may not be fully accurate and conclusions drawn should be validated through additional testing. 
