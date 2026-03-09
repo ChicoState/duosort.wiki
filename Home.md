@@ -1,12 +1,12 @@
 # DuoSort
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+DuoSort is a mobile app that simplifies organizing photos across multiple devices and storage platforms. It helps users quickly review, sort, and delete photos while clearly showing where each photo is stored or backed up.
 
 ## UX Team Members
 
 * **[Kaiya Hatashita](https://chicostate.github.io/ux-klhatashita/)** - Drew sketch for DuoSort, Completed Personas and Scenarios, Introduction, and Caveats. Created Figma Display Page.
 * **[Lindsey Lydon](https://github.com/ChicoState/ux-llydon)** - Drew sketch for DuoSort, Drew the revised final sketch to share with the 430 team on Slack. For Phase 1: I worked on Methods & Sketches and Diagrams for report. Developed wireframe for the Home/Setting screen.
-* **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
+* **[Nick Kaplan](https://github.com/ChicoState/ux-NickK21)** - Wrote the Findings and Conclusions sections. Assisted with interpreting results from the competitive analysis and heuristic evaluation to identify key usability insights and design recommendations for DuoSort.
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
 
 # User-Centered Design Artifacts
