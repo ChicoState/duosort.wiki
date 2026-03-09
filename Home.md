@@ -5,7 +5,7 @@
 ## UX Team Members
 
 * **[Kaiya Hatashita](https://chicostate.github.io/ux-klhatashita/)** - Drew sketch for DuoSort, Completed Personas and Scenarios, Introduction, and Caveats. Created Figma Display Page.
-* **[Lindsey Lydon](https://github.com/ChicoState/ux-llydon)** - Drew sketch for DuoSort, Drew the revised final sketch to share with the 430 team on Slack. For Phase 1 I worked on Methods & Sketches and Diagrams for report.
+* **[Lindsey Lydon](https://github.com/ChicoState/ux-llydon)** - Drew sketch for DuoSort, Drew the revised final sketch to share with the 430 team on Slack. For Phase 1: I worked on Methods & Sketches and Diagrams for report. Developed wireframe for the Home/Setting screen.
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
 
