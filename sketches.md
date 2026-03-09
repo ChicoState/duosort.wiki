@@ -30,6 +30,6 @@ Displays the Welcome/Home screen, Select image for Upload screen, multiple Progr
 
 ![Final Revised Sketch - Drawn by Lindsey Lydon](https://github.com/user-attachments/assets/44273774-6462-45c9-b12c-610d6a78295a)
 **Final Revised Sketch of DuoSort UX - Drawn by Lindsey Lydon**\
-Displays the Login screen, Home/Settings screen, Grid Gallery view screen, Progress/Loading message screen, Recently Deleted screen, and Sort view screen. As well as two drop down menu displays and notes on usage.\
+Displays the Login screen, Home/Settings screen, Grid Gallery view screen, Progress/Loading message screen, Recently Deleted screen, and Sort view screen. As well as two drop down menu displays and notes on usage.
 
 This was the revised and final version of UX Sketch for DuoSort, it incorporates all of the strongest and most user beneficial qualities that the team members devised in the initial sketch phase.
