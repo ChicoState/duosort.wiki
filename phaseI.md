@@ -48,3 +48,7 @@ These recommendations will guide the design of wireframes and prototypes in the 
 - Our methods did not include any user analysis, only input from the UX team members.
 - The evaluated competitors were chosen and evaluated quickly, any information behind paywalls was not accessed. 
 - This was exploratory, early stage research. Information found may not be fully accurate and conclusions drawn should be validated through additional testing. 
+- Quality ratings were subjective, and influenced by perceived strengths and weaknesses, not a standardized metric. 
+- The heuristic evaluation was based only on set characteristics, a list was limited in scope and may have been incomplete.
+- The heuristic evaluation focused primarily on PhotoSync, and was not preformed on any of the other competitors. 
+- Assumptions were made about user anxiety, storage confusion, and workflow inefficiencies based on team analysis, not user data. 
