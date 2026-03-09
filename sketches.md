@@ -8,7 +8,7 @@ We had four initial sketches created by each UX team member.  We each had a chan
 Initial Sketch of DuoSort UI - Drawn by Lindsey Lydon
 Displays the Login screen, Home/Settings screen, Drop down menu, Main view screen, and Gallery view screen.
 
-![Initial Sketch - Drawn by Kaiya Hatashita](<img width="790" height="599" alt="Screenshot 2026-03-08 at 6 46 42 PM" src="https://github.com/user-attachments/assets/474a7d9c-af0d-426a-b7bb-9c1cb17a8962" />)
+![Initial Sketch - Drawn by Kaiya Hatashita](https://github.com/user-attachments/assets/474a7d9c-af0d-426a-b7bb-9c1cb17a8962)
 Initial Sketch of DuoSort UI - Drawn by Kaiya Hatashita
 Displays Grid view screen, Slider view screen, Recently Deleted screen, Settings menu, and Login Screen.
 
@@ -17,4 +17,5 @@ Initial Sketch of DuoSort UI - Drawn by Sunami Dasgupta
 Displays the Welcome/Home screen, Select image for Upload screen, multiple Progress screens, and User Photo Evaluation screen.
 
 !!!Give context by explaining each sketch image!!!
+
 
