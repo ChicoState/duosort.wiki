@@ -33,3 +33,11 @@ Displays the Welcome/Home screen, Select image for Upload screen, multiple Progr
 Displays the Login screen, Home/Settings screen, Grid Gallery view screen, Progress/Loading message screen, Recently Deleted screen, and Sort view screen. As well as two drop down menu displays and notes on usage.
 
 This was the revised and final version of UX Sketch for DuoSort, it incorporates all of the strongest and most user beneficial qualities that the team members devised in the initial sketch phase.
+
+
+## Workflow Diagram
+
+![DuoSort Diagram - Created by Software Engineering team](https://github.com/user-attachments/assets/a4c16c99-ddfb-4425-8dfa-a2cdfa0bb9cf)
+
+**DuoSort Diagram - Created by Software Engineering team**\
+This is the Workflow Diagram of DuoSort. It was created for the first sprint of the project by the Software Engineering Team - Cole Hansen, Warren Grugett, Andrew Lopez Rosas, and Isaac Nava.
