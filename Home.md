@@ -7,8 +7,7 @@ DuoSort is a mobile app that simplifies organizing photos across multiple device
 * **[Kaiya Hatashita](https://chicostate.github.io/ux-klhatashita/)** - Drew sketch for DuoSort, Completed Personas and Scenarios, Introduction, and Caveats(Phase I). Created Display Page Wireframe. Contributed to competitive analysis, heuristic evaluation, and user personas and scenarios. 
 * **[Lindsey Lydon](https://github.com/ChicoState/ux-llydon)** - Drew sketch for DuoSort, Drew the revised final sketch to share with the 430 team on Slack. For Phase 1: I worked on Methods & Sketches and Diagrams for report. Developed wireframe for the Home/Setting screen.
 * **[Nick Kaplan](https://github.com/ChicoState/ux-NickK21)** - Wrote the Findings and Conclusions sections. Assisted with interpreting results from the competitive analysis and heuristic evaluation to identify key usability insights and design recommendations for DuoSort.
-* **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
-
+* **[Sunami Dasgupta](https://chicostate.github.io/ux-sunami09/)** - Wrote the Executive Summary for this section. Contributed to Personas and Scenarios, Competitive Analysis, and Heuristic Evaluation. Helped create sketches for the upload and duplicate-finding walkthrough. Developed wireframes for the login and sign-up pages for both phone and laptop screens.
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](personas/)
