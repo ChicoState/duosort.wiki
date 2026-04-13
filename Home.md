@@ -12,7 +12,7 @@ DuoSort is a mobile app that simplifies organizing photos across multiple device
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](wireframes/) - Coming Soon
+* [Wireframes](wireframes/)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
