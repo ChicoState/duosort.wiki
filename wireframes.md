@@ -7,7 +7,7 @@
 ![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e9a-8b3d-d96cb29bb732)
 
 ### Selecting Pages
-![](https://github.com/user-attachments/assets/058705e1-2a06-4d9e-b297-3d5dec917ff1)
+![](https://github.com/user-attachments/assets/62d24f16-6500-48af-a575-5c5f6e56af44)
 
 ### Sorting Page
 ![](https://github.com/user-attachments/assets/859db2fe-241c-45e6-a332-d2f1531caf5c)
