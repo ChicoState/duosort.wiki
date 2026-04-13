@@ -19,6 +19,6 @@
 ![](https://github.com/user-attachments/assets/f7ba12da-f472-4534-ad9c-71d872e9d1ad)
 
 ### Selecting Pages
-https://github.com/user-attachments/assets/daa3c400-17cd-43d2-a0ff-ddb299bc14bc
+![](https://github.com/user-attachments/assets/daa3c400-17cd-43d2-a0ff-ddb299bc14bc)
 
 ### Sorting Page
