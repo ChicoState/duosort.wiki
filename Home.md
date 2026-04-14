@@ -11,6 +11,9 @@ DuoSort is a mobile app that simplifies organizing photos across multiple device
 * **[Nick Kaplan](https://github.com/ChicoState/ux-NickK21)** - Wrote the Findings and Conclusions sections. Assisted with interpreting results from the competitive analysis and heuristic evaluation to identify key usability insights and design recommendations for DuoSort.
 
 * **[Sunami Dasgupta](https://chicostate.github.io/ux-sunami09/)** - Wrote the Executive Summary for this section. Contributed to Personas and Scenarios, Competitive Analysis, and Heuristic Evaluation. Helped create sketches for the upload and duplicate-finding walkthrough. Developed wireframes for the login and sign-up pages for both phone and laptop screens. For Phase II, wrote the Findings and Introduction sections based on the cognitive walkthrough results, and designed additional wireframes for the Gallery Page and Photo Details Page. Updated the login and sign-up pages to better fit the web experience
+
+* **[Nate Smith](https://github.com/ChicoState/ux-natesmitty1738)** - Created the wireframes cited in the [deletion confirmation page](Confirmation-modal/), and wrote about the reasoning behind their design. Helped write the executive summary for phase II. Caught up on the product design and direction as of phase II.
+
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](personas/)
