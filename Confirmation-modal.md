@@ -16,7 +16,7 @@ When not everything is backed up: explicit **permanent** warning; primary action
 
 ![](wireframe-deletion-confirm-not-all-backed-up.png)
 
-### Post-delete toast
+### Post-delete popup
 
 Confirms count / space freed; **undo** for quick recovery.
 
