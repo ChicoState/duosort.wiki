@@ -27,8 +27,8 @@ Both walkthroughs showed the same pattern users can start the task and even get 
 
 ## Conclusions
 
-!!
+From the findings of the Cognitive Walkthroughs conducted by our peers Stephen and Connor we were able to find that there were some features of our application that were less clear in the workflow or pathway of the the task. Particularly the feature for deleting photos was a usability defect, a point that we focused on updating between the two versions of our wireframes.
 
 ## Caveats
 
-!!
+- One of the caveats that we ran into in this phase was not having the audience feedback from the first SE demo until after the second version of our wireframes had been completed. It could have possibly given us more input for UX changes. 
