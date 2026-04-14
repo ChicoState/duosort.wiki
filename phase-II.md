@@ -27,11 +27,11 @@ Both walkthroughs showed the same pattern users can start the task and even get 
 
 ## Conclusions
 
-From the findings of the Cognitive Walkthroughs conducted by our peers Stephen and Connor we were able to find that there were some features of our application that were less clear in the workflow or pathway of the given task. The two were able to make it through most of the walkthrough without much error. Particularly the feature for deleting photos was a usability defect, a point that we focused on updating between the two versions of our wireframes.
+The Wireframes, Cognitive Walkthroughs, and audience feedback from the software engineering class demo in this phase provided us insight into changes that needed to be made between the first and second version of DuoSort's wireframes to enhance the user interaction for usability.
 
-The findings showed that the initial phases of the application were effective for the users to complete for the assigned task, but two areas for user defect were sorting and deletion. This drove us to refine our initial wireframe designs that were used in the walkthroughs to make the features more clear and easier for a user to find. Especially the sorting and deleting features for image management. 
+Based on the findings from the cognitive walkthroughs done by two peers, we saw that there were several design improvements that would be effective in improving the user experience. The main two areas for user defect found were image sorting and deletion. This drove us to refine our initial wireframe designs that were used in the walkthroughs to make the features more clear and easier for a user to find. The deletion feature was redesigned to be more visible and directly accessible within the workflow. Then the sorting interface was updated to provide clearer criteria and guidance, to help reduce confusion during user interaction. 
 
-Overall this phase was able to give us the data to improve DuoSort to move on to the prototype in phase 3.
+We also made small design upgrades to increase the fidelity of our wireframes to prepare for the next phase. Overall the section of workflow found to be areas of issue in the cognitive walkthroughs were adjusted to better align with user expectations. These research methods were able to give us the data to improve DuoSort to move on to the prototype in phase 3.
 
 ## Caveats
 
