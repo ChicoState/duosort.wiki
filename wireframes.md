@@ -3,9 +3,6 @@
 ### Login Page (Mobile) ~ Created by Sunami Dasgupta
 ![](https://github.com/user-attachments/assets/0450b224-8782-4b9c-ad22-decb1030f7df)
 
-### Login Page (Web) ~ Created by Sunami Dasgupta
-![](https://github.com/user-attachments/assets/771f832f-ae24-430b-a7e9-4ff2f2f96252)
-
 ### Home Page ~ Created by Lindsey Lydon
 ![](https://github.com/user-attachments/assets/53d0c797-650e-4156-98a1-c05915723d54)
 
