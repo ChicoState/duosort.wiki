@@ -8,7 +8,6 @@
 
 ### Home Page ~ Created by Lindsey Lydon
 ![](https://github.com/user-attachments/assets/53d0c797-650e-4156-98a1-c05915723d54)
-9a-8b3d-d96cb29bb732)
 
 ### Selecting Pages ~ Created by Kaiya Hatashita
 ![](https://github.com/user-attachments/assets/62d24f16-6500-48af-a575-5c5f6e56af44)
