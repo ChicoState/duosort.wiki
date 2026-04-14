@@ -2,7 +2,9 @@
 
 ## Introduction
 
-!!
+Phase II focused on improving DuoSort’s design based on what we learned in Phase I. We found that users struggle with manual photo sorting, confusion about where photos are stored, and fear of deleting important images. These issues guided our initial design.
+
+In this phase, we tested those designs through cognitive walkthroughs and informal feedback to see how real users interact with the app. We focused on key tasks like selecting, sorting, and deleting photos. Based on what we observed, we updated our wireframes to make the app easier to use, reduce confusion, and create a smoother workflow.
 
 ## Methods
 
@@ -14,7 +16,14 @@ Based on their feedback, we refined our second set of wireframes to address the 
 
 ## Findings
 
-!!
+Stephan and Connor, conducted their cognitive walkthroughs using the persona Maya Rodriguez and the scenario “Preparing for a Client Project.” They both noticed similar issues as Maya moved through the app.
+
+At the beginning, things worked well. Connor pointed out that Maya was able to use the search feature to find duplicate photos, and the sorting results made it clear that she was on the right track. So overall, the app does a good job helping users get started.
+However, once Maya reached the sorting stage, confusion started to show. Stephan mentioned that even though Maya got to the sorting interface, she didn’t really understand how to choose sorting criteria. The options weren’t very clear, so she wasn’t sure what to do next or if she was making progress.
+
+The biggest issue came at the end. Both Stephan and Connor observed that Maya couldn’t figure out how to delete the photos after finding duplicates. Connor said she would likely give up because there was no clear way to delete them. Stephan also noted that the only visible options were “Start New Sort” and “Export Results,” which didn’t match what Maya actually wanted to do. She expected a simple way to delete the selected photos, but that option was missing.
+
+Both walkthroughs showed the same pattern users can start the task and even get to the results but they get stuck at the final step. The app doesn’t support the main goal of deleting photos, which leads to frustration and confusion.
 
 ## Conclusions
 
