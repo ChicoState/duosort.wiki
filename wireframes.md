@@ -31,4 +31,5 @@
 ![](https://github.com/user-attachments/assets/c1100e16-6fb6-4762-bc83-b20db1244b40)
 
 ### Photo Details Page ~ Created by Sunami Dasgupta
-![](https://github.com/user-attachments/assets/989c5fcc-228d-4232-aa87-76f0f091fd44)
+![](https://github.com/user-attachments/assets/969ddab6-2894-419f-b30a-a014d41ad48d)
+
