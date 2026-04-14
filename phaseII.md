@@ -31,4 +31,8 @@ From the findings of the Cognitive Walkthroughs conducted by our peers Stephen a
 
 ## Caveats
 
-- One of the caveats that we ran into in this phase was not having the audience feedback from the first SE demo until after the second version of our wireframes had been completed. It could have possibly given us more input for UX changes. 
+- One of the caveats that we ran into in this phase was not having the audience feedback from the first SE demo until after the second version of our wireframes had been completed. It could have possibly given us more input for UX changes to complete during this phase. It can still be used on the next phase to further assist in refining a UX that our users can enjoy.
+
+- Another caveat is only having two evaluators for the cognitive walkthroughs, Even though all the evaluators were doing the walkthrough based off the same persona and scenario, having more evaluators increases the chances of getting additional feedback that could improve our workflow and UI.
+
+- We were only able to conduct one cognitive walkthrough in between the two versions of our wireframes. If we had been able to conduct an additional round of walkthroughs we could have further refined our projects usability.
