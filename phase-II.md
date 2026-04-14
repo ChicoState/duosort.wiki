@@ -29,11 +29,16 @@ Both walkthroughs showed the same pattern users can start the task and even get 
 
 From the findings of the Cognitive Walkthroughs conducted by our peers Stephen and Connor we were able to find that there were some features of our application that were less clear in the workflow or pathway of the given task. The two were able to make it through most of the walkthrough without much error. Particularly the feature for deleting photos was a usability defect, a point that we focused on updating between the two versions of our wireframes.
 
+The findings showed that the initial phases of the application were effective for the users to complete for the assigned task, but two areas for user defect were sorting and deletion. This drove us to refine our initial wireframe designs that were used in the walkthroughs to make the features more clear and easier for a user to find. Especially the sorting and deleting features for image management. 
+
+Overall this phase was able to give us the data to improve DuoSort to move on to the prototype in phase 3.
 
 ## Caveats
 
 - One of the caveats that we ran into in this phase was not having the audience feedback from the first SE demo until after the second version of our wireframes had been completed. It could have possibly given us more input for UX changes to complete during this phase. It can still be used on the next phase to further assist in refining a UX that our users can enjoy.
 
 - Another caveat is only having two evaluators for the cognitive walkthroughs, Even though all the evaluators were doing the walkthrough based off the same persona and scenario, having more evaluators increases the chances of getting additional feedback that could improve our workflow and UI.
+
+- The cognitive walkthroughs do not use quantitative metrics for the evaluation so the feedback is subjective and qualitative.
 
 - We were only able to conduct one cognitive walkthrough in between the two versions of our wireframes. If we had been able to conduct an additional round of walkthroughs we could have further refined our projects usability.
