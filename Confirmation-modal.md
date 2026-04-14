@@ -12,7 +12,7 @@ Backup summary + “safe to remove” + **30-day recovery** line before **Delete
 
 ### Confirmation variant (risk)
 
-When not everything is backed up: explicit **permanent** warning; primary action becomes **Delete anyway** so the user opts in.
+When not everything is backed up: explicit **permanent** warning; primary action becomes **delete anyway** so the user has the final say.
 
 ![](wireframe-deletion-confirm-not-all-backed-up.png)
 
