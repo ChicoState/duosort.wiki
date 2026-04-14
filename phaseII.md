@@ -12,7 +12,7 @@ Our team developed a series of wireframes to visualize the layout and provide ma
 
 During Sprint II, we conducted a cognitive walkthrough using the [scenario](personas/) “Preparing a Client Project,” which reflects a realistic situation in which Maya must free up storage space before a photoshoot. Two UX students from other teams acted as evaluators and were asked to simulate the scenario from Maya's perspective, and attempted to efficiently clean up duplicates while ensuring her archived work remained backed up. 
 
-Based on their feedback, we refined our second set of wireframes to address the confusion they encountered and improve usability. A third and final set of wireframes was further improved using feedback from our Software team, as well as insights gathered during their demonstration to 67 students and Professor Buffardi. The final wireframes can be accessed here: [Wireframes](wireframes/) and here: [Modal wireframe](Confirmation-modal).
+Based on their feedback, we refined our second set of wireframes to address the confusion they encountered and improve usability. A third and final set of wireframes was further improved using feedback from our Software team, as well as insights gathered during their demonstration to 67 students and Professor Buffardi. The final wireframes can be accessed here: [Wireframes](wireframes/) [Modal wireframe](Confirmation-modal).
 
 ## Findings
 
