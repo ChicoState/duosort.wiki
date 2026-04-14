@@ -6,9 +6,9 @@
 ### Login Page (Web) ~ Created by Sunami Dasgupta
 ![](https://github.com/user-attachments/assets/771f832f-ae24-430b-a7e9-4ff2f2f96252)
 
-
 ### Home Page ~ Created by Lindsey Lydon
-![](https://github.com/user-attachments/assests/26694561/Wireframes.1.pdf)
+![](https://github.com/user-attachments/assets/53d0c797-650e-4156-98a1-c05915723d54)
+9a-8b3d-d96cb29bb732)
 
 ### Selecting Pages ~ Created by Kaiya Hatashita
 ![](https://github.com/user-attachments/assets/62d24f16-6500-48af-a575-5c5f6e56af44)
@@ -19,7 +19,7 @@
 # Updated Wireframes
 
 ### Home Page ~ Created by Lindsey Lydon
-![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e9a-8b3d-d96cb29bb732)
+![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e
 
 ### Login Page ~ Created by Sunami Dasgupta
 ![](https://github.com/user-attachments/assets/f7ba12da-f472-4534-ad9c-71d872e9d1ad)
