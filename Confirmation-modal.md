@@ -1,6 +1,6 @@
 ## Deletion confirmation
 
-**Why:** Users could not complete delete after duplicates and did not trust end-state actions. These frames address that by (1) showing **backup status at the moment of confirm**, not elsewhere, (2) stating **recoverability up front** so deletion is less scary, (3) **error prevention** for mixed selections via a warning + **Delete anyway**, and (4) **immediate undo** after the fact.
+**Why:** Users could not complete delete after duplicates and did not trust end-state actions. These frames address that by (1) showing **backup status at the moment of confirm**, not elsewhere, (2) stating **recoverability up front** so deletion is less scary, (3) **error prevention** for mixed selections via a warning + **delete anyway**, and (4) **immediate undo** after the fact.
 
 Confirm modal → notification for immediate undo option.
 
