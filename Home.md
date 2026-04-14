@@ -55,7 +55,7 @@ Initial research and design focused on improving how users organize and manage p
 
 !!!Put phase II Executive Summary here!!!
 
-[Full phase II report](phase II/)
+[Full phase II report](phaseII/)
 
 # Phase III: Prototypes and User Testing
 
