@@ -56,7 +56,23 @@ Initial research and design focused on improving how users organize and manage p
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Phase II focused on evaluating DuoSort's initial wireframes through cognitive walkthroughs, informal feedback, and some good ol' critical thinking. The team identified where the workflow succeeds and where it breaks down, then revised the wireframes to address outstanding usability gaps.
+
+- Cognitive walkthroughs revealed usability strengths and failures across the sorting workflow:
+  - Two external UX evaluators walked through the wireframes using persona Maya and the scenario "Preparing for a Client Project"
+  - Login, search, and duplicate identification steps were intuitive and helped users feel on the right track
+  - Sorting criteria options were unclear, leaving users unsure how to proceed or whether they were making progress
+  - No clear path to delete photos existed after finding duplicates, causing both evaluators to note the user would likely give up
+
+- Informal feedback from the software engineering team and a classroom demo provided additional input:
+  - The SE team demonstrated DuoSort to approximately 67 undergraduate students and Professor Buffardi
+  - Feedback from the SE team and demo audience contributed to wireframe revisions
+
+- Updated wireframes introduced new screens and revised existing ones based on evaluation results:
+  - A Gallery page allows users to browse their photo library before sorting
+  - A Photo Details page lets users inspect individual photos and see where they are stored
+  - Login and Selecting pages were revised for improved clarity and flow
+  - The Home page with settings submenus was redesigned across both wireframe versions
 
 [Full phase II report](phaseII/)
 
