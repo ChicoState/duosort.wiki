@@ -18,6 +18,6 @@ When not everything is backed up: explicit **permanent** warning; primary action
 
 ### Post-delete toast
 
-Confirms count / space freed; **Undo** for quick recovery.
+Confirms count / space freed; **undo** for quick recovery.
 
 ![](wireframe-deletion-post-action-toast.png)
