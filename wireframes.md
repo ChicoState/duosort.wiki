@@ -18,7 +18,7 @@
 # Updated Wireframes
 
 ### Home Page ~ Created by Lindsey Lydon
-![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e
+![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e9a-8b3d-d96cb29bb732)
 
 ### Login Page ~ Created by Sunami Dasgupta
 ![](https://github.com/user-attachments/assets/f7ba12da-f472-4534-ad9c-71d872e9d1ad)
