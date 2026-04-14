@@ -1,4 +1,4 @@
-# Phase I: Analyzing Users, Competitors, and Initial Designs
+# Phase II: Cognitive Walkthroughs, Refining interaction, and designing wireframes
 
 ## Introduction
 
