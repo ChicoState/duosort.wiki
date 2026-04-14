@@ -8,7 +8,7 @@
 
 
 ### Home Page ~ Created by Lindsey Lydon
-![](https://github.com/user-attachments/assets/4a440efc-f1cf-4e9a-8b3d-d96cb29bb732)
+![](https://github.com/user-attachments/files/26694561/Wireframes.1.pdf)
 
 ### Selecting Pages ~ Created by Kaiya Hatashita
 ![](https://github.com/user-attachments/assets/62d24f16-6500-48af-a575-5c5f6e56af44)
