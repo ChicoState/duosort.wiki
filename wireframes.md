@@ -24,6 +24,8 @@
 ![](https://github.com/user-attachments/assets/daa3c400-17cd-43d2-a0ff-ddb299bc14bc)
 
 ### Sorting Page ~ Created by Nick Kaplan
+<img width="1453" height="1083" alt="F237AE32-7D86-40B9-AA5D-16B1E6C8A974" src="https://github.com/user-attachments/assets/d0494627-163e-4234-a7da-59beb2e104c3" />
+
 
 # Second Wireframe Option
 
