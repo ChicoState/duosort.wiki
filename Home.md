@@ -80,6 +80,24 @@ Phase II focused on evaluating DuoSort's initial wireframes through cognitive wa
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Phase III focused on testing the DuoSort prototype with users to better understand how people interact with the interface and where usability issues still exist. Participants completed three main tasks: finding duplicate photos, deleting photos, and sorting photos.
+
+- Usability testing revealed both strengths and weaknesses in the prototype:
+
+  - Task 2 (deleting photos) was the most successful task and received the highest ease and satisfaction ratings  
+  - Participants found the delete interaction simple, intuitive, and easy to complete  
+  - Task 3(sorting photos) caused the most confusion and had the lowest completion rate  
+  - Several participants expected clearer sorting controls, filtering options, and better navigation throughout the workflow  
+
+- Participants also shared common frustrations with existing photo management applications:
+
+  - Running out of storage  
+  - Paying for additional storage  
+  - Difficulty organizing large photo libraries  
+
+- The study showed that DuoSort performs well for simple photo management tasks, but the sorting workflow still needs improvement:
+
+  - Future revisions should improve navigation and sorting clarity  
+  - More filtering and categorization features should be added to support organization
 
 [Full phase III report](phaseIII/)
