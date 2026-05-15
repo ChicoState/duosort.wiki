@@ -22,6 +22,14 @@ At the end of the session, participants answered debrief questions about what wo
 
 ## Findings
 
+From the 5 preliminary questions we asked all of the participants, we found that the top critiques for the current applications they were all using for photo storage and management were:
+- Running out of storage
+- Paying for additional storage
+- Difficulty organizing photos
+- Weak search/filtering functionality
+- Desire for easier sharing and categorization
+
+
 Below are the metrics of the three tasks that the six participants were given in the user study. The data sheet containing all the results can be found here. 
 
 ### Task 1 - Find Duplicate Photos
@@ -39,6 +47,10 @@ Standard Deviation: 1.41
 #### Task Satisfaction Rating
 Mean: 3.50\
 Standard Deviation: 1.38
+
+#### Main Themes
+- Had to use manual sorting for duplicates
+- Similar design to other apps
 
 
 ### Task 2 - Delete Photos
@@ -58,6 +70,10 @@ Standard Deviation: 1.41
 Mean: 5.0 (missing two scores)\
 Standard Deviation: 0
 
+#### Main Themes
+- Delete button was easy to find
+- All participants were quick to complete this task
+
 
 ### Task 3 - Sort Photos
 
@@ -76,7 +92,14 @@ Standard Deviation: 1.0
 Mean: 1.8 (missing one score)\
 Standard Deviation: 0.84
 
-Across all three of our tasks, task 3 rated the lowest in task completed by the participants.
+#### Main Themes
+- Participants found this task confusing
+- Recommended a way to filter or group photos by category or folder
+- Swiping arrows had familiar feel
+- Needs better search-ability
+
+
+Across all three of our tasks, task 3 rated the lowest in task completed by the participants. The most successful task was task 2 - delete photos, all participants noted on the data sheet were able to complete the task to the moderators satisfaction.
 ￼
 
 ## Conclusions
