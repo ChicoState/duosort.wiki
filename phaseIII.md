@@ -26,11 +26,11 @@ From the 5 preliminary questions we asked all of the participants, we found that
 - Running out of storage
 - Paying for additional storage
 - Difficulty organizing photos
-- Weak search/filtering functionality
+- Weak search or filtering functionality
 - Desire for easier sharing and categorization
 
 
-Below are the metrics of the three tasks that the six participants were given in the user study. The data sheet containing all the results can be found here. 
+Below are the metrics of the three tasks that the six participants were given in the user study. The full data sheet containing all the results and responses can be found here. 
 
 ### Task 1 - Find Duplicate Photos
 
@@ -49,8 +49,9 @@ Mean: 3.50\
 Standard Deviation: 1.38
 
 #### Main Themes
-- Had to use manual sorting for duplicates
-- Similar design to other apps
+- Some participants assumed manual sorting for duplicate photos (visually comparing).
+- Participants noted the interface felt similar to existing photo apps in use.
+- Participants clicked through multiple screens before finding the correct interaction.
 
 
 ### Task 2 - Delete Photos
@@ -71,8 +72,10 @@ Mean: 5.0 (missing two scores)\
 Standard Deviation: 0
 
 #### Main Themes
-- Delete button was easy to find
-- All participants were quick to complete this task
+- Participants found the delete button easy to locate.
+- All participants were quick to complete this task.
+- The swipe-arrow interaction felt both fresh and familiar to participants.
+- Participants described the interface as simple and straight forward.
 
 
 ### Task 3 - Sort Photos
@@ -93,13 +96,15 @@ Mean: 1.8 (missing one score)\
 Standard Deviation: 0.84
 
 #### Main Themes
-- Participants found this task confusing
-- Recommended a way to filter or group photos by category or folder
-- Swiping arrows had familiar feel
-- Needs better search-ability
+- Participants found the sorting workflow confusing.
+- Several participants recommended adding filtering or grouping options by category or folder.
+- Participants said swiping arrows had familiar feel.
+- Participants expected clearer sorting controls and navigation.
 
 
-Across all three of our tasks, task 3 rated the lowest in task completed by the participants. The most successful task was task 2, all participants noted on the data sheet were able to complete the task to the moderators satisfaction. Task 2 also had the highest average rating in both ease and satisfaction among all the participants. 
+Across all three of our tasks, task 3 rated the lowest in task completed by the participants. In fact in was the lowest in participant completion, ease, and satisfaction. Many participants noted confusion while attempting to navigate the sorting interface and expected more visible filtering or categorization controls. The most successful task was task 2, all participants noted on the data sheet were able to complete the task to the moderators satisfaction. Task 2 also had the highest average rating in both ease and satisfaction among all the participants.
+
+Overall, Participants noted the familiar components and simplistic design to interface. However the participants pointed out a need for improvement with the sorting organization and further assistance with navigating some of the pages.
 ￼
 
 ## Conclusions
