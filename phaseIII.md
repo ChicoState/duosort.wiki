@@ -29,3 +29,12 @@ At the end of the session, participants answered debrief questions about what wo
 
 
 ## Caveats
+There were several limitations to this study:
+
+First, the prototype was not a fully functional application. Some confusion may have been caused by prototype limitations, incomplete clickable areas, or interactions that did not behave like a finished app.
+
+Second, the task wording may have influenced the results. For example, one participant said the third task implied folders or search, which suggests that the “Sort Photos” task may not have been specific enough. In future testing, the task wording should be refined so users understand the goal without being directly told where to click.
+
+Third, the participant group may not fully represent DuoSort’s target users. Some participants liked the idea but did not feel they personally needed the app often. Future testing should include more users who regularly manage large photo libraries, run out of storage, or work across multiple devices and cloud services.
+
+Finally, because this was a small pilot usability test, the findings should be treated as early design feedback rather than final proof of the prototype’s success or failure. The results are still useful because they point to clear patterns, especially around unclear navigation, confusing sorting steps, and the need for stronger feedback during deletion. However, a larger round of testing after revising the prototype would help confirm whether these changes actually improve the user experience.
