@@ -24,57 +24,57 @@ At the end of the session, participants answered debrief questions about what wo
 
 Below are the metrics of the three tasks that the six participants were given in the user study. The data sheet containing all the results can be found here. 
 
-#### Task 1 - Find Duplicate Photos
+### Task 1 - Find Duplicate Photos
 
 
-##### Task Completed\
+#### Task Completed
 Successfully completed: 4\
 Not completed: 2\
-Completion: 66.67%\
+Completion: 66.67%
 
-##### Task Easiness Rating\
+#### Task Easiness Rating
 Mean: 3.25\
-Standard Deviation: 1.41\
+Standard Deviation: 1.41
 
-##### Task Satisfaction Rating\
+#### Task Satisfaction Rating
 Mean: 3.50\
-Standard Deviation: 1.38\
+Standard Deviation: 1.38
 
 
-#### Task 2 - Delete Photos
+### Task 2 - Delete Photos
 
 
-##### Task Completed\
+#### Task Completed
 Successfully completed: 5\
 Not completed: 0\
-Completion: 100%\
-* Missing one data point\
+Completion: 100%
+* Missing one data point
 
-##### Task Easiness Rating\
+#### Task Easiness Rating
 Mean: 4.8 (missing one score)\
-Standard Deviation: 1.41\
+Standard Deviation: 1.41
 
-##### Task Satisfaction Rating\
+#### Task Satisfaction Rating
 Mean: 5.0 (missing two scores)\
-Standard Deviation: 0\
+Standard Deviation: 0
 
 
-#### Task 3 - Sort Photos
+### Task 3 - Sort Photos
 
 
-##### Task Completed\
+#### Task Completed
 Successfully completed: 2\
 Not completed: 3\
-Completion: 40.0%\
-* Missing one data point\
+Completion: 40.0%
+* Missing one data point
 
-##### Task Easiness Rating\
+#### Task Easiness Rating
 Mean: 2.0 (missing one score)\
-Standard Deviation: 1.0\
+Standard Deviation: 1.0
 
-##### Task Satisfaction Rating\
+#### Task Satisfaction Rating
 Mean: 1.8 (missing one score)\
-Standard Deviation: 0.84\
+Standard Deviation: 0.84
 
 Across all three of our tasks, task 3 rated the lowest in task completed by the participants.
 ￼
