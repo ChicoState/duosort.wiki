@@ -25,13 +25,15 @@ At the end of the session, participants answered debrief questions about what wo
 Below are the metrics of the three tasks that the six participants were given in the user study. The data sheet containing all the results can be found here. 
 
 #### Task 1 - Find Duplicate Photos
-##### Task Completed
-Successfully completed: 4
-Not completed: 2
-Completion: 66.67%
 
-##### Task Easiness Rating
-Mean: 3.25
+
+##### Task Completed..
+Successfully completed: 4..
+Not completed: 2..
+Completion: 66.67%..
+
+##### Task Easiness Rating..
+Mean: 3.25..
 Standard Deviation: 1.41
 
 ##### Task Satisfaction Rating
