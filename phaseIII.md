@@ -99,7 +99,7 @@ Standard Deviation: 0.84
 - Needs better search-ability
 
 
-Across all three of our tasks, task 3 rated the lowest in task completed by the participants. The most successful task was task 2 - delete photos, all participants noted on the data sheet were able to complete the task to the moderators satisfaction.
+Across all three of our tasks, task 3 rated the lowest in task completed by the participants. The most successful task was task 2, all participants noted on the data sheet were able to complete the task to the moderators satisfaction. Task 2 also had the highest average rating in both ease and satisfaction among all the participants. 
 ￼
 
 ## Conclusions
