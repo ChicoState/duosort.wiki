@@ -109,6 +109,25 @@ Overall, Participants noted the familiar components and simplistic design to int
 
 ## Conclusions
 
+Taken together, the Phase III results paint a clear picture. Participants responded well to simple, familiar interactions, especially deletion. However, they struggled when the prototype required them to discover multi-step workflows or organize photos without stronger structural cues.
+
+### Recommended changes to improve the user experience
+
+The strongest signal is that the sorting experience needs to be revisited. Sorting had the weakest completion, ease, and satisfaction scores. Participants also repeatedly described the workflow as confusing.
+
+The feedback suggests several concrete improvements. DuoSort should provide more visible grouping and organization options, such as categories or folder-like structures. Sorting controls should also be clearer, and navigation should make the next step obvious instead of requiring users to explore across multiple screens.
+
+Duplicate finding should also be improved for discoverability and user confidence. Not all participants completed the task, and some seemed to assume they needed to compare photos manually side by side rather than use a guided duplicate workflow. Improvements could include a more prominent entry point, clearer language explaining what “duplicates” means in DuoSort, and stronger feedback about what the system has detected versus what the user still needs to verify.
+
+Across tasks, several participants clicked through multiple screens before finding the correct interaction. This suggests a broader opportunity to reduce navigation overhead. Clearer information hierarchy, stronger labeling, and contextual guidance at key decision points would help users move through the prototype more confidently.
+
+### Aspects of the design affirmed to remain as-is
+
+Deletion is the clearest success story. Completion was strong, participants were quick, and ratings for ease and satisfaction were highest for this task. The team can treat the delete affordance placement and the overall deletion flow as validated design directions.
+
+Participants also responded positively to the swipe arrow interaction. They described it as both fresh and familiar, which makes it worth preserving as a signature interaction pattern where appropriate.
+
+More generally, participants noted that parts of DuoSort felt similar to mainstream photo apps. This supports keeping a familiar visual language and interaction vocabulary. However, organization workflows should be made more explicit in the next iteration.
 
 
 ## Caveats
