@@ -2,7 +2,7 @@
 
 ## Introduction
 
-
+Phase III focused on testing the DuoSort prototype with users to evaluate how well the design supports key photo management tasks. Participants completed tasks such as finding duplicates, deleting photos, and sorting photos while sharing their thoughts aloud. The goal was to identify usability issues, understand user expectations, and use the feedback to guide future improvements to the prototype.
 
 ## Methods
 During Phase III, our team conducted usability testing using prototype walkthroughs of DuoSort. The purpose of this study was to evaluate how easily users could complete tasks and identify areas of confusion or frustration with the interface.
